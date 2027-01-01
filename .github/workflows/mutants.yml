@@ -71,7 +71,7 @@ jobs:
       # flag that 27.x passes regardless of `--test-package`; a release that
       # stopped doing that would quietly test the wrong package and report
       # everything as caught.
-      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
+      - uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: cargo-mutants@27.1.0
 
